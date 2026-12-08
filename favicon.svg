@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>100 km in 10 days</title>
+  <rect width="64" height="64" rx="12" fill="#111"/>
+  <g fill="none" stroke="#c6ff6b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M10 22 L17 15 L17 49"/>
+    <ellipse cx="32" cy="32" rx="7.5" ry="16"/>
+    <ellipse cx="50" cy="32" rx="7.5" ry="16"/>
+  </g>
+</svg>
