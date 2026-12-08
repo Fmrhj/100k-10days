@@ -69,7 +69,6 @@
     if (winners.length) {
       setTimeout(confetti, 600);
     }
-    visitorCounter();
   }
 
   function inWindow(date, cfg) {
@@ -236,17 +235,6 @@
     }
     $('dlg').showModal();
     if (km >= goal) confetti();
-  }
-
-  // ---------- Visitor counter ----------
-  // GitHub Pages has no backend, so this is a per-browser count (localStorage)
-  // on top of a fake starting number. Pure retro theatre.
-  function visitorCounter() {
-    const BASE = 1337;
-    let n = parseInt(localStorage.getItem('visits') || '0', 10) || 0;
-    n += 1;
-    localStorage.setItem('visits', String(n));
-    $('visitors').textContent = String(BASE + n).padStart(6, '0');
   }
 
   // ---------- Confetti ----------

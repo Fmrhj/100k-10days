@@ -40,4 +40,3 @@ Athletes without a token are skipped, so one person can use Strava while the oth
 Athlete `a` uses `STRAVA_REFRESH_TOKEN_A`, `b` uses `..._B`. Add more ids in manual.json plus matching secrets and workflow env lines.
 
 ## Notes
-- The visitor counter is per-browser (localStorage) on a fake starting number. GitHub Pages has no backend.
