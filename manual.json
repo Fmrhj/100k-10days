@@ -1,0 +1,41 @@
+{
+  "challenge": {
+    "title": "100 KM IN 10 DAYS",
+    "start": "2026-12-08",
+    "days": 10,
+    "goal_km": 100,
+    "strava_title_prefix": "100k/10days:"
+  },
+  "order": ["b", "a", "together"],
+  "athletes": {
+    "b": { "name": "RIEKE",   "face": "faces/rieke_2.jpg" },
+    "a": { "name": "FERNANDO", "face": "faces/fernando_2.jpg" }
+  },
+  "donation": {
+    "headline": "SPONSOR THE CHALLENGE",
+    "note": "We do the running, you do the sponsoring, and together we kick the far right off the track.",
+    "steps": [
+      "Pick your kilometers, anything from km 1 to km 100, on Rike's or Fernando's run. The hilly ones are extra heroic.",
+      "Each kilometer costs at least 1 €. Pay what you like, our legs won't judge.",
+      "Send your donation with your kilometers in the payment reference, e.g. km5, km10, km99.",
+      "We put your name next to your kilometer, so that stretch of sweat is officially yours."
+    ],
+    "link_text": "Your kilometer is waiting:",
+    "link_label": "PICK YOUR KM",
+    "link": "https://docs.google.com/document/d/1lpp8Pp6p8M62R1-HWu3sFHaquTXdAIbjYMAI421x3jo/edit?usp=sharing",
+    "charities_text": "Every euro runs straight to:",
+    "charities": [
+      { "name": "Polylux", "url": "https://polylux.network/en",
+        "about": "Backs the youth centres, neighbourhood and anti-racist groups that stand up to the far right in East Germany." },
+      { "name": "Campact", "url": "https://www.campact.de",
+        "about": "Keeps the AfD on its toes, from pushing for a party ban to funding local groups that defend democracy." }
+    ]
+  },
+  "ticker": [
+    "Welcome to the 100 KM in 10 DAYS challenge",
+    "All donations go to charity"
+  ],
+  "runs": [
+    { "athlete": "b", "date": "2026-12-08", "km": 17, "name": "100-17=83k", "description": "Kilometers donated by: Horst, marie-Theres.\n\nForgot to start the watch so plus 2k"}
+  ]
+}

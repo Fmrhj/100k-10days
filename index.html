@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>100 KM in 10 DAYS</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="confetti" aria-hidden="true"></canvas>
+
+  <div class="marquee" role="marquee" aria-label="News ticker">
+    <div class="marquee-track" id="ticker"></div>
+  </div>
+
+  <main class="page">
+    <header>
+      <h1 id="title" class="outline">100 KM IN 10 DAYS</h1>
+      <figure class="photo">
+        <img src="photo.jpg" width="1600" height="1200" alt="The two runners smiling at the camera on day 1, with hand-drawn lime lettering: 100 - 17 = 83, DAY 1/10">
+      </figure>
+      <p class="countdown"><span class="count" id="days-left">--</span> <span id="days-label" class="outline">DAYS LEFT</span></p>
+    </header>
+
+    <section aria-labelledby="progress-h">
+      <h2 id="progress-h" class="outline">THE RUNS</h2>
+      <div id="athletes"><p>Loading...</p></div>
+    </section>
+
+    <section class="donate" aria-labelledby="donate-h">
+      <h2 id="donate-h" class="outline">SPONSOR US</h2>
+      <p id="donate-note"></p>
+      <details id="donate-how" class="how" hidden>
+        <summary>HOW IT WORKS</summary>
+        <ol id="donate-steps" class="steps"></ol>
+      </details>
+      <p id="donate-pledge" hidden>
+        <span id="pledge-text"></span><br>
+        <a id="pledge-link" class="big-btn" target="_blank" rel="noopener noreferrer">PICK YOUR KM</a>
+      </p>
+      <div id="charities" hidden>
+        <p id="charities-text"></p>
+        <ul id="charities-list" class="charities"></ul>
+      </div>
+      <p class="charity">All donations go to charity</p>
+    </section>
+
+    <footer>
+      <p class="small">visitor no.</p>
+      <div class="odometer" id="visitors" aria-live="polite">000000</div>
+      <p class="small">Strava data last changed: <span id="updated">never</span></p>
+    </footer>
+  </main>
+
+  <dialog id="dlg">
+    <h2 id="dlg-title" class="outline">Run log</h2>
+    <div id="dlg-body"></div>
+    <form method="dialog"><button class="btn" autofocus>OK</button></form>
+  </dialog>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,217 @@
+:root {
+  --bg: #111;
+  --fg: #f2f2f2;
+  --lime: #c6ff6b;
+  --dim: #8a8a8a;
+  --hand: "Gochi Hand", "Comic Sans MS", cursive;
+  --marker: "Permanent Marker", "Marker Felt", "Comic Sans MS", cursive;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--hand);
+  font-size: 20px;
+  line-height: 1.3;
+}
+
+.page { max-width: 720px; margin: 0 auto; padding: 24px 14px 48px; }
+header, .donate, footer { text-align: center; }
+section { margin: 44px 0; }
+.small { font-size: 16px; color: var(--dim); margin: 4px 0; }
+
+/* Outlined marker lettering, like the photo */
+.outline {
+  font-family: var(--marker);
+  font-weight: normal;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--lime);
+  letter-spacing: 2px;
+  margin: 0 0 16px;
+}
+h1.outline { font-size: clamp(34px, 9vw, 64px); line-height: 1.05; margin: 8px 0 20px; }
+h2.outline { font-size: clamp(26px, 6vw, 38px); }
+
+.photo { margin: 0; }
+.photo img { width: 100%; height: auto; display: block; }
+
+.countdown { margin: 18px 0 0; display: flex; justify-content: center; align-items: baseline; gap: 14px; }
+.count { font-size: 64px; color: var(--lime); line-height: 1; }
+.countdown .outline { font-size: 34px; margin: 0; }
+
+/* ---------- Ticker ---------- */
+.marquee {
+  background: var(--lime);
+  color: #111;
+  font-family: var(--hand);
+  font-size: 18px;
+  overflow: hidden;
+  white-space: nowrap;
+  padding: 4px 0;
+}
+.marquee-track { display: inline-block; padding-left: 100%; animation: scroll 30s linear infinite; }
+.marquee:hover .marquee-track { animation-play-state: paused; }
+@keyframes scroll { to { transform: translateX(-100%); } }
+
+/* ---------- Athletes ---------- */
+.athlete { margin-bottom: 26px; }
+.athlete-row { display: flex; align-items: center; gap: 12px; }
+.progress-wrap { flex: 1; min-width: 0; }
+.name-line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 8px; margin-bottom: 6px; }
+.name { font-family: var(--marker); letter-spacing: 1px; }
+.eq { color: var(--lime); font-size: 24px; }
+
+/* Combined bar: no face button, so keep the width aligned with the others */
+.athlete.combined .athlete-row { padding-right: 68px; }
+.athlete.combined { padding-bottom: 22px; margin-bottom: 30px; border-bottom: 2px dashed #333; }
+/* When the combined bar is not on top, put the divider above it instead */
+.athlete.combined:not(:first-child) { padding: 22px 0 0; margin: 30px 0 0; border-bottom: none; border-top: 2px dashed #333; }
+
+/* Segmented installer-style bar */
+.progress { display: flex; gap: 3px; height: 28px; padding: 3px; border: 2px solid var(--lime); }
+.seg { flex: 1; background: transparent; }
+.seg.on { background: var(--lime); }
+
+.face-btn {
+  width: 56px; height: 56px;
+  padding: 0;
+  flex: none;
+  background: none;
+  border: 2px solid var(--lime);
+  border-radius: 50%;
+  overflow: hidden;
+  cursor: pointer;
+}
+.face-btn:hover { background: #222; }
+.face-btn img { width: 100%; height: 100%; display: block; object-fit: cover; border-radius: 50%; }
+.face-btn img[src$=".svg"] { image-rendering: pixelated; }
+.face-btn:focus-visible, .btn:focus-visible { outline: 2px dashed var(--fg); outline-offset: 3px; }
+
+/* ---------- Dialog / buttons ---------- */
+.btn {
+  background: none;
+  color: var(--lime);
+  border: 2px solid var(--lime);
+  padding: 4px 22px;
+  font: inherit;
+  cursor: pointer;
+}
+.btn:hover { background: var(--lime); color: #111; }
+dialog {
+  background: var(--bg);
+  color: var(--fg);
+  border: 2px solid var(--lime);
+  max-width: 380px;
+  width: calc(100% - 24px);
+  padding: 18px;
+  font-family: var(--hand);
+}
+dialog::backdrop { background: rgba(0, 0, 0, .7); }
+#dlg-body ul { padding-left: 18px; margin: 0 0 14px; }
+#dlg-body li { margin-bottom: 10px; }
+.run-desc { margin: 2px 0 0; font-size: 17px; color: var(--dim); white-space: pre-line; }
+dialog h2.outline { font-size: 24px; }
+
+/* ---------- Donation ---------- */
+.charity { color: var(--lime); font-size: 26px; margin: 14px 0 4px; }
+
+/* Collapsible "How it works": closed by default, opens on click */
+.how { margin: 10px 0 18px; }
+.how summary {
+  display: inline-block;
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--marker);
+  font-size: 22px;
+  letter-spacing: 1px;
+  color: var(--lime);
+  padding: 2px 6px;
+}
+.how summary::-webkit-details-marker { display: none; }
+.how summary::after { content: " +"; }
+.how[open] summary::after { content: " –"; }
+.how summary:hover { text-decoration: underline; }
+.how summary:focus-visible { outline: 2px dashed var(--fg); outline-offset: 3px; }
+
+/* "How it works" steps with big outlined marker numbers */
+.steps {
+  list-style: none;
+  counter-reset: step;
+  padding: 0;
+  margin: 18px auto 24px;
+  max-width: 480px;
+  text-align: left;
+}
+.steps li {
+  counter-increment: step;
+  display: flex;
+  align-items: baseline;
+  gap: 14px;
+  margin-bottom: 12px;
+}
+.steps li::before {
+  content: counter(step);
+  flex: none;
+  width: 36px;
+  font-family: var(--marker);
+  font-size: 36px;
+  line-height: 1;
+  text-align: center;
+  color: transparent;
+  -webkit-text-stroke: 2px var(--lime);
+}
+
+/* Big outlined call-to-action, same look as the headings */
+.big-btn {
+  display: inline-block;
+  margin-top: 10px;
+  font-family: var(--marker);
+  font-size: clamp(24px, 6vw, 34px);
+  letter-spacing: 2px;
+  color: var(--lime);
+  text-decoration: none;
+  border: 3px solid var(--lime);
+  padding: 6px 24px;
+}
+.big-btn:hover, .big-btn:focus-visible { background: var(--lime); color: #111; }
+.big-btn:focus-visible { outline: 2px dashed var(--fg); outline-offset: 4px; }
+#donate-pledge { margin: 0 0 28px; }
+
+#charities-text { margin-bottom: 6px; }
+.charities { list-style: none; padding: 0; margin: 0 0 14px; display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+.charities li { flex: 1 1 240px; max-width: 320px; }
+.charities .about { font-size: 17px; color: var(--dim); margin: 8px 0 0; }
+.charities a {
+  display: inline-block;
+  font-family: var(--marker);
+  font-size: 22px;
+  letter-spacing: 1px;
+  color: var(--lime);
+  text-decoration: none;
+  border: 2px solid var(--lime);
+  padding: 4px 16px;
+}
+.charities a:hover { background: var(--lime); color: #111; }
+.charities a:focus-visible { outline: 2px dashed var(--fg); outline-offset: 3px; }
+
+/* ---------- Visitors ---------- */
+.odometer {
+  display: inline-block;
+  font-family: var(--hand);
+  font-size: 28px;
+  letter-spacing: 6px;
+  color: var(--lime);
+  border: 2px solid var(--lime);
+  padding: 0 8px 0 14px;
+  margin-bottom: 14px;
+}
+
+/* ---------- Confetti ---------- */
+#confetti { position: fixed; inset: 0; width: 100%; height: 100%; pointer-events: none; z-index: 50; }
+
+@media (prefers-reduced-motion: reduce) {
+  .marquee-track { animation: none; padding-left: 0; }
+}
