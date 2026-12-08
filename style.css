@@ -56,6 +56,32 @@ h2.outline { font-size: clamp(26px, 6vw, 38px); }
 .marquee:hover .marquee-track { animation-play-state: paused; }
 @keyframes scroll { to { transform: translateX(-100%); } }
 
+/* ---------- Runs heading + hand-drawn hint arrow to the faces ---------- */
+.runs-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 10px; }
+.log-hint {
+  display: flex;
+  align-items: flex-start;
+  gap: 4px;
+  margin: 0 0 -8px;
+  color: var(--fg);
+  opacity: .7;
+  font-size: 15px;
+  line-height: 1.1;
+  text-align: right;
+}
+/* Drawn at 36px wide (viewBox 48): tip at x=36 lands 9px from the svg's
+   right edge; margin-right puts it over the face centre (56px / 2 = 28px). */
+.hint-arrow {
+  flex: none;
+  margin: 8px 19px 0 0;
+  fill: none;
+  stroke: var(--fg);
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.hint-arrow .dash { stroke-dasharray: 4 5; }
+
 /* ---------- Athletes ---------- */
 .athlete { margin-bottom: 26px; }
 .athlete-row { display: flex; align-items: center; gap: 12px; }
