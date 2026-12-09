@@ -37,8 +37,13 @@
     // itself, or from manual.moods[athlete][date] for Strava runs).
     const weather = data.weather || {};
     const moods = manual.moods || {};
-    const runs = [...(data.runs || []), ...(manual.runs || [])].map((r) => ({
+    const all = [...(data.runs || []), ...(manual.runs || [])];
+    // We run together: a run without a start time borrows the time of another run that day.
+    const timeByDate = {};
+    for (const r of all) if (r.time && !timeByDate[r.date]) timeByDate[r.date] = r.time;
+    const runs = all.map((r) => ({
       ...r,
+      time: r.time || timeByDate[r.date],
       weather: weather[r.date],
       mood: r.mood ?? (moods[r.athlete] || {})[r.date],
     }));
@@ -356,15 +361,19 @@
     const meta = document.createElement('span');
     meta.className = 'run-meta';
     if (r.weather) {
-      const [icon, word] = weatherInfo(Number(r.weather.code));
+      // At the run's start hour if we know it ("time": "HH:MM"), else the day's high.
+      const hour = /^\d{2}:\d{2}$/.test(r.time || '') && (r.weather.hours || {})[r.time.slice(0, 2)];
+      const [icon, word] = weatherInfo(Number(hour ? hour.code : r.weather.code));
       const w = document.createElement('span');
       w.className = 'weather';
-      w.title = `Neukölln: ${word}, ${r.weather.tmin}° to ${r.weather.tmax}°C`;
+      w.title = hour
+        ? `Neukölln at ${r.time}: ${word}, ${hour.temp}°C`
+        : `Neukölln: ${word}, ${r.weather.tmin}° to ${r.weather.tmax}°C`;
       const i = document.createElement('span');
       i.setAttribute('aria-hidden', 'true');
       i.textContent = icon;
       const t = document.createElement('span');
-      t.textContent = `${r.weather.tmax}°C`;
+      t.textContent = `${hour ? hour.temp : r.weather.tmax}°C`;
       const sr = document.createElement('span');
       sr.className = 'sr-only';
       sr.textContent = `${word}, `;

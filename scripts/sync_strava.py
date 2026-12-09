@@ -62,6 +62,7 @@ def fetch_runs(token, athlete, after, before, prefix):
         desc = (http_json(f"https://www.strava.com/api/v3/activities/{a['id']}", token=token)
                 .get("description") or "").strip()
         run = {"id": a["id"], "athlete": athlete, "date": date,
+               "time": a["start_date_local"][11:16],  # local start "HH:MM"
                "km": round(a["distance"] / 1000, 2), "name": a.get("name", "Run")}
         if desc:
             run["description"] = desc
@@ -70,20 +71,27 @@ def fetch_runs(token, athlete, after, before, prefix):
 
 
 def fetch_weather(start, days):
-    """Daily Berlin-Neukölln weather from Open-Meteo (no key): {date: {code, tmax, tmin}}, or {} on error."""
+    """Berlin-Neukölln weather from Open-Meteo (no key), or {} on error:
+    {date: {code, tmax, tmin, hours: {"HH": {code, temp}}}}."""
     end = (datetime.strptime(start, "%Y-%m-%d") + timedelta(days=days - 1)).strftime("%Y-%m-%d")
     try:
-        d = http_json("https://api.open-meteo.com/v1/forecast", params={
+        w = http_json("https://api.open-meteo.com/v1/forecast", params={
             "latitude": 52.48, "longitude": 13.435, "timezone": "Europe/Berlin",  # Berlin-Neukölln
             "daily": "weather_code,temperature_2m_max,temperature_2m_min",
-            "start_date": start, "end_date": end})["daily"]
+            "hourly": "weather_code,temperature_2m",
+            "start_date": start, "end_date": end})
+        d, h = w["daily"], w["hourly"]
     except Exception as e:  # weather must never block the run sync
         print(f"Weather fetch failed, keeping previous weather: {e}", file=sys.stderr)
         return {}
-    return {day: {"code": c, "tmax": round(hi), "tmin": round(lo)}
-            for day, c, hi, lo in zip(d["time"], d["weather_code"],
-                                      d["temperature_2m_max"], d["temperature_2m_min"])
-            if None not in (c, hi, lo)}
+    out = {day: {"code": c, "tmax": round(hi), "tmin": round(lo), "hours": {}}
+           for day, c, hi, lo in zip(d["time"], d["weather_code"],
+                                     d["temperature_2m_max"], d["temperature_2m_min"])
+           if None not in (c, hi, lo)}
+    for t, c, temp in zip(h["time"], h["weather_code"], h["temperature_2m"]):  # t = "YYYY-MM-DDTHH:00"
+        if t[:10] in out and None not in (c, temp):
+            out[t[:10]]["hours"][t[11:13]] = {"code": c, "temp": round(temp)}
+    return out
 
 
 def main():
