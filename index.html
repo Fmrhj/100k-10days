@@ -22,9 +22,12 @@
   <main class="page">
     <header>
       <h1 id="title" class="outline">100 KM IN 10 DAYS</h1>
-      <figure class="photo">
-        <img src="photo.jpg" width="1600" height="1200" alt="The two runners smiling at the camera on day 1, with hand-drawn lime lettering: 100 - 17 = 83, DAY 1/10">
-      </figure>
+      <section class="gallery" aria-roledescription="carousel" aria-label="Photos of each day">
+        <div class="gallery-track" id="gallery-track" tabindex="0"></div>
+        <button class="gal-btn prev" type="button" id="gal-prev" aria-label="Previous day">&lsaquo;</button>
+        <button class="gal-btn next" type="button" id="gal-next" aria-label="Next day">&rsaquo;</button>
+        <div class="gal-dots" id="gal-dots"></div>
+      </section>
       <p class="countdown"><span class="count" id="days-left">--</span> <span id="days-label" class="outline">DAYS LEFT</span></p>
     </header>
 
@@ -56,7 +59,7 @@
         <p id="charities-text"></p>
         <ul id="charities-list" class="charities"></ul>
       </div>
-      <p class="charity">All donations go to charity</p>
+      <p class="charity">All donations contribute to supporting local social initiatives</p>
     </section>
 
     <footer>

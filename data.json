@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T18:22:48Z",
+  "updated": "2026-12-09T12:21:44Z",
   "runs": [
     {
       "id": 21275509534,
@@ -8,6 +8,66 @@
       "km": 16.32,
       "name": "100k/10days: day 1",
       "description": "With rike g. Kilometers donated by Rike G."
+    },
+    {
+      "id": 21284356338,
+      "athlete": "a",
+      "date": "2026-12-09",
+      "km": 12.21,
+      "name": "100k/10days: day 2",
+      "description": "Wit rike g. Kilometers donated by Marie-theres & Horst \ud83e\udef6"
     }
-  ]
+  ],
+  "weather": {
+    "2026-12-08": {
+      "code": 61,
+      "tmax": 7,
+      "tmin": 0
+    },
+    "2026-12-09": {
+      "code": 80,
+      "tmax": 7,
+      "tmin": 0
+    },
+    "2026-12-10": {
+      "code": 80,
+      "tmax": 8,
+      "tmin": 4
+    },
+    "2026-12-11": {
+      "code": 80,
+      "tmax": 4,
+      "tmin": 1
+    },
+    "2026-12-12": {
+      "code": 71,
+      "tmax": 2,
+      "tmin": 0
+    },
+    "2026-12-13": {
+      "code": 77,
+      "tmax": 2,
+      "tmin": 0
+    },
+    "2026-12-14": {
+      "code": 77,
+      "tmax": 3,
+      "tmin": 0
+    },
+    "2026-12-15": {
+      "code": 63,
+      "tmax": 13,
+      "tmin": 3
+    },
+    "2026-12-16": {
+      "code": 51,
+      "tmax": 11,
+      "tmin": 9
+    },
+    "2026-12-17": {
+      "code": 51,
+      "tmax": 10,
+      "tmin": 6
+    }
+  }
 }

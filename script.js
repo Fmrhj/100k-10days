@@ -33,10 +33,25 @@
 
     const cfg = manual.challenge;
     const goal = cfg.goal_km;
-    const runs = [...(data.runs || []), ...(manual.runs || [])];
+    // Attach Berlin weather (by date, from data.json) and mood (from the run
+    // itself, or from manual.moods[athlete][date] for Strava runs).
+    const weather = data.weather || {};
+    const moods = manual.moods || {};
+    const runs = [...(data.runs || []), ...(manual.runs || [])].map((r) => ({
+      ...r,
+      weather: weather[r.date],
+      mood: r.mood ?? (moods[r.athlete] || {})[r.date],
+    }));
 
     renderTitle(cfg);
     renderCountdown(cfg);
+    renderGallery(manual.photos || []);
+    // "accent": "lime" | "pink" (names of palette colours in style.css) or a hex like "#ffcc00".
+    if (manual.accent) {
+      const a = String(manual.accent).trim();
+      const value = /^#[0-9a-f]{3,8}$/i.test(a) ? a : /^[a-z]+$/i.test(a) ? `var(--${a})` : '';
+      if (value) document.documentElement.style.setProperty('--accent', value);
+    }
     renderTicker(manual.ticker || []);
     renderDonation(manual.donation || {});
     $('updated').textContent = data.updated ? new Date(data.updated).toLocaleString() : 'never';
@@ -101,6 +116,78 @@
     }
     $('days-left').textContent = String(left).padStart(2, '0');
     $('days-label').textContent = label;
+  }
+
+  // Photos in manual.photos, oldest first. Opens on the newest day; swipe,
+  // arrows, dots or keyboard arrows move between days.
+  function renderGallery(photos) {
+    const track = $('gallery-track');
+    const dots = $('gal-dots');
+    const prev = $('gal-prev');
+    const next = $('gal-next');
+    track.textContent = '';
+    dots.textContent = '';
+    photos = photos.filter((p) => p && p.src);
+    if (!photos.length) {
+      track.closest('.gallery').hidden = true;
+      return;
+    }
+
+    photos.forEach((p, i) => {
+      const fig = document.createElement('figure');
+      fig.className = 'slide';
+      fig.setAttribute('role', 'group');
+      fig.setAttribute('aria-roledescription', 'slide');
+      fig.setAttribute('aria-label', `Day ${i + 1} of ${photos.length}`);
+      const img = document.createElement('img');
+      img.src = p.src;
+      img.alt = p.alt || `Day ${i + 1}`;
+      img.width = 1600;
+      img.height = 1200;
+      if (i < photos.length - 1) img.loading = 'lazy';
+      fig.appendChild(img);
+      track.appendChild(fig);
+
+      const dot = document.createElement('button');
+      dot.type = 'button';
+      dot.setAttribute('aria-label', `Show day ${i + 1}`);
+      dot.addEventListener('click', () => go(i));
+      dots.appendChild(dot);
+    });
+
+    const single = photos.length === 1;
+    prev.hidden = next.hidden = dots.hidden = single;
+
+    let current = photos.length - 1;
+    function go(i, smooth = true) {
+      current = Math.max(0, Math.min(photos.length - 1, i));
+      track.scrollTo({ left: current * track.clientWidth, behavior: smooth ? 'smooth' : 'auto' });
+      update();
+    }
+    function update() {
+      [...dots.children].forEach((d, i) => d.setAttribute('aria-current', String(i === current)));
+      prev.disabled = current === 0;
+      next.disabled = current === photos.length - 1;
+    }
+
+    prev.onclick = () => go(current - 1);
+    next.onclick = () => go(current + 1);
+    track.addEventListener('keydown', (e) => {
+      if (e.key === 'ArrowLeft') { e.preventDefault(); go(current - 1); }
+      if (e.key === 'ArrowRight') { e.preventDefault(); go(current + 1); }
+    });
+    // Keep dots/arrows in sync when the user swipes.
+    let t;
+    track.addEventListener('scroll', () => {
+      clearTimeout(t);
+      t = setTimeout(() => {
+        const i = Math.round(track.scrollLeft / track.clientWidth);
+        if (i !== current) { current = i; update(); }
+      }, 80);
+    });
+    window.addEventListener('resize', () => go(current, false));
+
+    requestAnimationFrame(() => go(current, false));
   }
 
   function renderTicker(items) {
@@ -209,6 +296,85 @@
     return wrap;
   }
 
+  // ---------- Weather + mood for the run log ----------
+  // WMO weather codes (Open-Meteo) grouped into an icon and a word.
+  function weatherInfo(code) {
+    if (code === 0) return ['☀️', 'Sunny'];
+    if (code <= 2) return ['🌤️', 'Partly cloudy'];
+    if (code === 3) return ['☁️', 'Cloudy'];
+    if (code <= 48) return ['🌫️', 'Foggy'];
+    if (code <= 57) return ['🌦️', 'Drizzle'];
+    if (code <= 67) return ['🌧️', 'Rain'];
+    if (code <= 77) return ['🌨️', 'Snow'];
+    if (code <= 82) return ['🌧️', 'Showers'];
+    if (code <= 86) return ['🌨️', 'Snow showers'];
+    return ['⛈️', 'Thunderstorm'];
+  }
+
+  const MOODS = {
+    // 5 gets squinting happy eyes and an open grin so it reads clearly above 4.
+    5: { label: 'Great mood', mouth: 'M9 19 L23 19 Q16 29 9 19 Z', grin: true },
+    4: { label: 'Good mood', mouth: 'M11 21 Q16 25 21 21' },
+    3: { label: 'Okay mood', mouth: 'M11 22 L21 22' },
+    2: { label: 'Tired', mouth: 'M11 23 Q16 19.5 21 23' },
+    1: { label: 'Wrecked', mouth: 'M10 24 Q16 17 22 24' },
+  };
+
+  // Small hand-drawn face in the accent colour, like the smileys in the photos.
+  function moodFace(level) {
+    const m = MOODS[level];
+    const NS = 'http://www.w3.org/2000/svg';
+    const svg = document.createElementNS(NS, 'svg');
+    svg.setAttribute('viewBox', '0 0 32 32');
+    svg.setAttribute('class', 'mood');
+    svg.setAttribute('role', 'img');
+    svg.setAttribute('aria-label', m.label);
+    const title = document.createElementNS(NS, 'title');
+    title.textContent = m.label;
+    svg.appendChild(title);
+    const add = (tag, attrs) => {
+      const el = document.createElementNS(NS, tag);
+      for (const [k, v] of Object.entries(attrs)) el.setAttribute(k, v);
+      svg.appendChild(el);
+    };
+    add('circle', { cx: 16, cy: 16, r: 13.5, class: 'line' });
+    if (m.grin) {
+      add('path', { d: 'M9 14 Q11.5 10.5 14 14', class: 'line' });
+      add('path', { d: 'M18 14 Q20.5 10.5 23 14', class: 'line' });
+    } else {
+      add('circle', { cx: 11.5, cy: 13, r: 1.8, class: 'dot' });
+      add('circle', { cx: 20.5, cy: 13, r: 1.8, class: 'dot' });
+    }
+    add('path', { d: m.mouth, class: m.grin ? 'line grin' : 'line' });
+    return svg;
+  }
+
+  function runMeta(r) {
+    const level = Number(r.mood);
+    const hasMood = Number.isInteger(level) && MOODS[level];
+    if (!r.weather && !hasMood) return null;
+    const meta = document.createElement('span');
+    meta.className = 'run-meta';
+    if (r.weather) {
+      const [icon, word] = weatherInfo(Number(r.weather.code));
+      const w = document.createElement('span');
+      w.className = 'weather';
+      w.title = `Neukölln: ${word}, ${r.weather.tmin}° to ${r.weather.tmax}°C`;
+      const i = document.createElement('span');
+      i.setAttribute('aria-hidden', 'true');
+      i.textContent = icon;
+      const t = document.createElement('span');
+      t.textContent = `${r.weather.tmax}°C`;
+      const sr = document.createElement('span');
+      sr.className = 'sr-only';
+      sr.textContent = `${word}, `;
+      w.append(i, sr, t);
+      meta.appendChild(w);
+    }
+    if (hasMood) meta.appendChild(moodFace(level));
+    return meta;
+  }
+
   function showRuns(name, km, goal, runs) {
     $('dlg-title').textContent = `${name} - Run log`;
     const body = $('dlg-body');
@@ -223,6 +389,8 @@
       for (const r of runs) {
         const li = document.createElement('li');
         li.textContent = `${r.date}: ${Number(r.km).toFixed(1)} km${r.name ? ' - ' + r.name : ''}`;
+        const meta = runMeta(r);
+        if (meta) li.appendChild(meta);
         if (r.description) {
           const p = document.createElement('p');
           p.className = 'run-desc';

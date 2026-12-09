@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="32" height="32" shape-rendering="crispEdges">
+  <title>Placeholder face A (replace with your photo)</title>
+  <rect width="32" height="32" fill="#ffff00"/>
+  <rect x="8" y="9" width="4" height="5" fill="#000"/>
+  <rect x="20" y="9" width="4" height="5" fill="#000"/>
+  <rect x="8" y="21" width="2" height="2" fill="#000"/>
+  <rect x="10" y="23" width="12" height="2" fill="#000"/>
+  <rect x="22" y="21" width="2" height="2" fill="#000"/>
+</svg>

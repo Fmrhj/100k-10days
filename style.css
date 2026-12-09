@@ -1,7 +1,11 @@
 :root {
   --bg: #111;
   --fg: #f2f2f2;
+  /* Saved palette: day 1 lettering (lime) and day 2 lettering (pink).
+     The active one is chosen with "accent" in manual.json. */
   --lime: #c6ff6b;
+  --pink: #fcaed6;
+  --accent: var(--pink);
   --dim: #8a8a8a;
   --hand: "Gochi Hand", "Comic Sans MS", cursive;
   --marker: "Permanent Marker", "Marker Felt", "Comic Sans MS", cursive;
@@ -28,23 +32,66 @@ section { margin: 44px 0; }
   font-family: var(--marker);
   font-weight: normal;
   color: transparent;
-  -webkit-text-stroke: 2px var(--lime);
+  -webkit-text-stroke: 2px var(--accent);
   letter-spacing: 2px;
   margin: 0 0 16px;
 }
 h1.outline { font-size: clamp(34px, 9vw, 64px); line-height: 1.05; margin: 8px 0 20px; }
 h2.outline { font-size: clamp(26px, 6vw, 38px); }
 
-.photo { margin: 0; }
-.photo img { width: 100%; height: auto; display: block; }
+/* ---------- Day photo gallery (swipe, arrows, dots) ---------- */
+.gallery { position: relative; }
+.gallery-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  scrollbar-width: none;
+}
+.gallery-track::-webkit-scrollbar { display: none; }
+.gallery-track:focus-visible { outline: 2px dashed var(--fg); outline-offset: 3px; }
+.slide { flex: 0 0 100%; margin: 0; scroll-snap-align: center; }
+.slide img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+
+.gal-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 40px; height: 40px;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: rgba(17, 17, 17, .65);
+  color: var(--accent);
+  font: 28px/1 var(--marker);
+  cursor: pointer;
+}
+.gal-btn.prev { left: 8px; }
+.gal-btn.next { right: 8px; }
+.gal-btn:hover { background: var(--accent); color: #111; }
+.gal-btn:focus-visible { outline: 2px dashed var(--fg); outline-offset: 3px; }
+.gal-btn[disabled] { opacity: 0; pointer-events: none; }
+
+.gal-dots { display: flex; justify-content: center; gap: 8px; margin-top: 10px; }
+.gal-dots button {
+  width: 12px; height: 12px;
+  padding: 0;
+  border-radius: 50%;
+  border: 2px solid var(--accent);
+  background: transparent;
+  cursor: pointer;
+}
+.gal-dots button[aria-current="true"] { background: var(--accent); }
+.gal-dots button:focus-visible { outline: 2px dashed var(--fg); outline-offset: 2px; }
+
+@media (prefers-reduced-motion: reduce) { .gallery-track { scroll-behavior: auto; } }
 
 .countdown { margin: 18px 0 0; display: flex; justify-content: center; align-items: baseline; gap: 14px; }
-.count { font-size: 64px; color: var(--lime); line-height: 1; }
+.count { font-size: 64px; color: var(--accent); line-height: 1; }
 .countdown .outline { font-size: 34px; margin: 0; }
 
 /* ---------- Ticker ---------- */
 .marquee {
-  background: var(--lime);
+  background: var(--accent);
   color: #111;
   font-family: var(--hand);
   font-size: 18px;
@@ -88,7 +135,7 @@ h2.outline { font-size: clamp(26px, 6vw, 38px); }
 .progress-wrap { flex: 1; min-width: 0; }
 .name-line { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0 8px; margin-bottom: 6px; }
 .name { font-family: var(--marker); letter-spacing: 1px; }
-.eq { color: var(--lime); font-size: 24px; }
+.eq { color: var(--accent); font-size: 24px; }
 
 /* Combined bar: no face button, so keep the width aligned with the others */
 .athlete.combined .athlete-row { padding-right: 68px; }
@@ -97,16 +144,16 @@ h2.outline { font-size: clamp(26px, 6vw, 38px); }
 .athlete.combined:not(:first-child) { padding: 22px 0 0; margin: 30px 0 0; border-bottom: none; border-top: 2px dashed #333; }
 
 /* Segmented installer-style bar */
-.progress { display: flex; gap: 3px; height: 28px; padding: 3px; border: 2px solid var(--lime); }
+.progress { display: flex; gap: 3px; height: 28px; padding: 3px; border: 2px solid var(--accent); }
 .seg { flex: 1; background: transparent; }
-.seg.on { background: var(--lime); }
+.seg.on { background: var(--accent); }
 
 .face-btn {
   width: 56px; height: 56px;
   padding: 0;
   flex: none;
   background: none;
-  border: 2px solid var(--lime);
+  border: 2px solid var(--accent);
   border-radius: 50%;
   overflow: hidden;
   cursor: pointer;
@@ -119,17 +166,17 @@ h2.outline { font-size: clamp(26px, 6vw, 38px); }
 /* ---------- Dialog / buttons ---------- */
 .btn {
   background: none;
-  color: var(--lime);
-  border: 2px solid var(--lime);
+  color: var(--accent);
+  border: 2px solid var(--accent);
   padding: 4px 22px;
   font: inherit;
   cursor: pointer;
 }
-.btn:hover { background: var(--lime); color: #111; }
+.btn:hover { background: var(--accent); color: #111; }
 dialog {
   background: var(--bg);
   color: var(--fg);
-  border: 2px solid var(--lime);
+  border: 2px solid var(--accent);
   max-width: 380px;
   width: calc(100% - 24px);
   padding: 18px;
@@ -138,11 +185,20 @@ dialog {
 dialog::backdrop { background: rgba(0, 0, 0, .7); }
 #dlg-body ul { padding-left: 18px; margin: 0 0 14px; }
 #dlg-body li { margin-bottom: 10px; }
+.run-meta { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
+.run-meta .weather { display: inline-flex; align-items: center; gap: 4px; color: var(--fg); }
+.mood { width: 26px; height: 26px; flex: none; }
+.mood .line { fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-linecap: round; }
+.mood .dot, .mood .line.grin { fill: var(--accent); }
+.sr-only {
+  position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+}
 .run-desc { margin: 2px 0 0; font-size: 17px; color: var(--dim); white-space: pre-line; }
 dialog h2.outline { font-size: 24px; }
 
 /* ---------- Donation ---------- */
-.charity { color: var(--lime); font-size: 26px; margin: 14px 0 4px; }
+.charity { color: var(--accent); font-size: 26px; margin: 14px 0 4px; }
 
 /* Collapsible "How it works": closed by default, opens on click */
 .how { margin: 10px 0 18px; }
@@ -153,7 +209,7 @@ dialog h2.outline { font-size: 24px; }
   font-family: var(--marker);
   font-size: 22px;
   letter-spacing: 1px;
-  color: var(--lime);
+  color: var(--accent);
   padding: 2px 6px;
 }
 .how summary::-webkit-details-marker { display: none; }
@@ -187,7 +243,7 @@ dialog h2.outline { font-size: 24px; }
   line-height: 1;
   text-align: center;
   color: transparent;
-  -webkit-text-stroke: 2px var(--lime);
+  -webkit-text-stroke: 2px var(--accent);
 }
 
 /* Big outlined call-to-action, same look as the headings */
@@ -197,12 +253,12 @@ dialog h2.outline { font-size: 24px; }
   font-family: var(--marker);
   font-size: clamp(24px, 6vw, 34px);
   letter-spacing: 2px;
-  color: var(--lime);
+  color: var(--accent);
   text-decoration: none;
-  border: 3px solid var(--lime);
+  border: 3px solid var(--accent);
   padding: 6px 24px;
 }
-.big-btn:hover, .big-btn:focus-visible { background: var(--lime); color: #111; }
+.big-btn:hover, .big-btn:focus-visible { background: var(--accent); color: #111; }
 .big-btn:focus-visible { outline: 2px dashed var(--fg); outline-offset: 4px; }
 #donate-pledge { margin: 0 0 28px; }
 
@@ -215,12 +271,12 @@ dialog h2.outline { font-size: 24px; }
   font-family: var(--marker);
   font-size: 22px;
   letter-spacing: 1px;
-  color: var(--lime);
+  color: var(--accent);
   text-decoration: none;
-  border: 2px solid var(--lime);
+  border: 2px solid var(--accent);
   padding: 4px 16px;
 }
-.charities a:hover { background: var(--lime); color: #111; }
+.charities a:hover { background: var(--accent); color: #111; }
 .charities a:focus-visible { outline: 2px dashed var(--fg); outline-offset: 3px; }
 
 /* ---------- Confetti ---------- */

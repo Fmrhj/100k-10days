@@ -31,11 +31,22 @@
         "about": "Keeps the AfD on its toes, from pushing for a party ban to funding local groups that defend democracy." }
     ]
   },
+  "accent": "pink",
+  "photos": [
+    { "src": "assets/days/day01.jpg", "alt": "Rieke and Fernando smiling on day 1, with hand-drawn lime lettering: 100 - 17 = 83, DAY 1/10" },
+    { "src": "assets/days/day02.jpg", "alt": "Rieke and Fernando in the rain on day 2, with hand-drawn pink lettering: 83 - 12 = 71, DAY 02/10" }
+  ],
   "ticker": [
     "Welcome to the 100 KM in 10 DAYS challenge",
-    "All donations go to charity"
+    "where we will try to run 100km in, well, 10 days",
+    "All donations contribute to supporting local social initiatives"
   ],
+  "moods": {
+    "b": { "2026-12-08": 5, "2026-12-09": 4 },
+    "a": { "2026-12-08": 5, "2026-12-09": 4 }
+  },
   "runs": [
-    { "athlete": "b", "date": "2026-12-08", "km": 17, "name": "100-17=83k", "description": "Kilometers donated by: Horst, marie-Theres.\n\nForgot to start the watch so plus 2k"}
+    { "athlete": "b", "date": "2026-12-08", "km": 17, "name": "100-17=83k", "description": "Kilometers donated by: Horst, marie-Theres.\n\nForgot to start the watch so plus 2k"},
+    { "athlete": "b", "date": "2026-12-09", "km": 12.15, "name": "83-12=71k", "description": "Kilometers donated by: Marie-Theres, Fernando, Elke & Renate\n\nThank you"}
   ]
 }

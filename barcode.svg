@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 110" width="220" height="110" shape-rendering="crispEdges">
+  <title>Placeholder barcode (replace with your real donation barcode/QR)</title>
+  <rect width="220" height="110" fill="#fff"/>
+  <g fill="#000">
+    <rect x="10" y="10" width="3" height="70"/><rect x="16" y="10" width="1" height="70"/>
+    <rect x="20" y="10" width="2" height="70"/><rect x="26" y="10" width="4" height="70"/>
+    <rect x="33" y="10" width="1" height="70"/><rect x="37" y="10" width="3" height="70"/>
+    <rect x="43" y="10" width="2" height="70"/><rect x="48" y="10" width="1" height="70"/>
+    <rect x="52" y="10" width="4" height="70"/><rect x="59" y="10" width="2" height="70"/>
+    <rect x="64" y="10" width="1" height="70"/><rect x="68" y="10" width="3" height="70"/>
+    <rect x="74" y="10" width="2" height="70"/><rect x="79" y="10" width="4" height="70"/>
+    <rect x="86" y="10" width="1" height="70"/><rect x="90" y="10" width="2" height="70"/>
+    <rect x="95" y="10" width="3" height="70"/><rect x="101" y="10" width="1" height="70"/>
+    <rect x="105" y="10" width="4" height="70"/><rect x="112" y="10" width="2" height="70"/>
+    <rect x="117" y="10" width="1" height="70"/><rect x="121" y="10" width="3" height="70"/>
+    <rect x="127" y="10" width="2" height="70"/><rect x="132" y="10" width="4" height="70"/>
+    <rect x="139" y="10" width="1" height="70"/><rect x="143" y="10" width="2" height="70"/>
+    <rect x="148" y="10" width="3" height="70"/><rect x="154" y="10" width="1" height="70"/>
+    <rect x="158" y="10" width="4" height="70"/><rect x="165" y="10" width="2" height="70"/>
+    <rect x="170" y="10" width="1" height="70"/><rect x="174" y="10" width="3" height="70"/>
+    <rect x="180" y="10" width="2" height="70"/><rect x="185" y="10" width="4" height="70"/>
+    <rect x="192" y="10" width="1" height="70"/><rect x="196" y="10" width="2" height="70"/>
+    <rect x="201" y="10" width="3" height="70"/><rect x="207" y="10" width="3" height="70"/>
+  </g>
+  <text x="110" y="98" font-family="monospace" font-size="12" text-anchor="middle" fill="#000">0 100100 100100</text>
+</svg>
