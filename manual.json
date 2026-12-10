@@ -31,10 +31,11 @@
         "about": "Keeps the AfD on its toes, from pushing for a party ban to funding local groups that defend democracy." }
     ]
   },
-  "accent": "pink",
+  "accent": "yellow",
   "photos": [
     { "src": "assets/days/day01.jpg", "alt": "Rieke and Fernando smiling on day 1, with hand-drawn lime lettering: 100 - 17 = 83, DAY 1/10" },
-    { "src": "assets/days/day02.jpg", "alt": "Rieke and Fernando in the rain on day 2, with hand-drawn pink lettering: 83 - 12 = 71, DAY 02/10" }
+    { "src": "assets/days/day02.jpg", "alt": "Rieke and Fernando in the rain on day 2, with hand-drawn pink lettering: 83 - 12 = 71, DAY 02/10" },
+    { "src": "assets/days/day03.JPG", "alt": "Rieke and Fernando running in the dark and rain on day 3, with blue hand-drawn lettering: 71 - 12 = 59, DAY 03/10, yellow smileys and two little umbrellas over Fernando's eyes" }
   ],
   "ticker": [
     "Welcome to the 100 KM in 10 DAYS challenge",
@@ -42,11 +43,12 @@
     "All donations contribute to supporting local social initiatives"
   ],
   "moods": {
-    "b": { "2026-12-08": 5, "2026-12-09": 4 },
-    "a": { "2026-12-08": 5, "2026-12-09": 4 }
+    "b": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 3},
+    "a": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 2}
   },
   "runs": [
     { "athlete": "b", "date": "2026-12-08", "km": 17, "name": "100-17=83k", "description": "Kilometers donated by: Horst, marie-Theres.\n\nForgot to start the watch so plus 2k"},
-    { "athlete": "b", "date": "2026-12-09", "km": 12.15, "name": "83-12=71k", "description": "Kilometers donated by: Marie-Theres, Fernando, Elke & Renate\n\nThank you"}
+    { "athlete": "b", "date": "2026-12-09", "km": 12.15, "name": "83-12=71k", "description": "Kilometers donated by: Marie-Theres, Fernando, Elke & Renate\n\nThank you"},
+    { "athlete": "b", "date": "2026-12-10", "km": 12.43, "name": "71-12=59k", "description": "Kms donated by: Elke Glaser, Renate Stalf, Tomek(hbd), Rike Neb, Agnes Glinkowski\n\nThank you :)"}
   ]
 }

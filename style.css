@@ -1,8 +1,9 @@
 :root {
   --bg: #111;
   --fg: #f2f2f2;
-  /* Saved palette: day 1 lettering (lime) and day 2 lettering (pink).
+  /* Saved palette: day 1 lettering (lime), day 2 (pink), day 3 smileys (yellow).
      The active one is chosen with "accent" in manual.json. */
+  --yellow: #ffff8c;
   --lime: #c6ff6b;
   --pink: #fcaed6;
   --accent: var(--pink);
