@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:08:52Z",
+  "updated": "2026-12-11T20:12:30Z",
   "runs": [
     {
       "id": 21275509534,
@@ -27,6 +27,15 @@
       "km": 12.54,
       "name": "100k/10days: day 3",
       "description": "rike g hardest one so far. Tons of love for the donated kms of Elke and Renate \ud83e\udef6."
+    },
+    {
+      "id": 21310609938,
+      "athlete": "a",
+      "date": "2026-12-11",
+      "time": "17:08",
+      "km": 10.34,
+      "name": "100k/10days: day 4",
+      "description": "Thank you Hermo and Jacke for the kms!"
     }
   ],
   "weather": {
@@ -437,8 +446,8 @@
           "temp": 3
         },
         "23": {
-          "code": 3,
-          "temp": 2
+          "code": 2,
+          "temp": 3
         }
       }
     },
@@ -453,14 +462,14 @@
         },
         "01": {
           "code": 3,
-          "temp": 1
+          "temp": 2
         },
         "02": {
           "code": 3,
           "temp": 1
         },
         "03": {
-          "code": 2,
+          "code": 3,
           "temp": 1
         },
         "04": {
@@ -480,7 +489,7 @@
           "temp": 0
         },
         "08": {
-          "code": 2,
+          "code": 3,
           "temp": 0
         },
         "09": {
@@ -505,11 +514,11 @@
         },
         "14": {
           "code": 3,
-          "temp": 1
+          "temp": 2
         },
         "15": {
           "code": 61,
-          "temp": 1
+          "temp": 2
         },
         "16": {
           "code": 61,
@@ -524,16 +533,16 @@
           "temp": 3
         },
         "19": {
-          "code": 53,
+          "code": 3,
           "temp": 3
         },
         "20": {
-          "code": 53,
+          "code": 51,
           "temp": 3
         },
         "21": {
           "code": 51,
-          "temp": 2
+          "temp": 3
         },
         "22": {
           "code": 3,
@@ -541,13 +550,13 @@
         },
         "23": {
           "code": 3,
-          "temp": 1
+          "temp": 2
         }
       }
     },
     "2026-12-13": {
-      "code": 77,
-      "tmax": 1,
+      "code": 80,
+      "tmax": 2,
       "tmin": 0,
       "hours": {
         "00": {
@@ -560,38 +569,38 @@
         },
         "02": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "03": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "04": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "05": {
-          "code": 3,
-          "temp": 0
+          "code": 61,
+          "temp": 1
         },
         "06": {
-          "code": 3,
-          "temp": 0
+          "code": 61,
+          "temp": 1
         },
         "07": {
-          "code": 71,
-          "temp": 0
+          "code": 61,
+          "temp": 1
         },
         "08": {
-          "code": 71,
-          "temp": 0
+          "code": 61,
+          "temp": 2
         },
         "09": {
-          "code": 71,
-          "temp": 0
+          "code": 61,
+          "temp": 1
         },
         "10": {
-          "code": 71,
+          "code": 73,
           "temp": 0
         },
         "11": {
@@ -603,32 +612,32 @@
           "temp": 0
         },
         "13": {
-          "code": 71,
-          "temp": 0
+          "code": 53,
+          "temp": 1
         },
         "14": {
           "code": 61,
-          "temp": 1
+          "temp": 2
         },
         "15": {
-          "code": 61,
-          "temp": 1
+          "code": 80,
+          "temp": 2
         },
         "16": {
-          "code": 61,
-          "temp": 1
+          "code": 80,
+          "temp": 2
         },
         "17": {
           "code": 61,
-          "temp": 1
+          "temp": 2
         },
         "18": {
-          "code": 55,
-          "temp": 0
+          "code": 80,
+          "temp": 2
         },
         "19": {
-          "code": 77,
-          "temp": 0
+          "code": 80,
+          "temp": 1
         },
         "20": {
           "code": 77,
