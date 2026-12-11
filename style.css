@@ -52,7 +52,9 @@ h2.outline { font-size: clamp(26px, 6vw, 38px); }
 .gallery-track::-webkit-scrollbar { display: none; }
 .gallery-track:focus-visible { outline: 2px dashed var(--fg); outline-offset: 3px; }
 .slide { flex: 0 0 100%; margin: 0; scroll-snap-align: center; }
-.slide img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; display: block; }
+/* Each photo keeps its own proportions (the merged day 4 one is wider than 4:3) */
+.slide { display: flex; align-items: center; background: #0b0b0b; }
+.slide img { width: 100%; height: auto; display: block; }
 
 .gal-btn {
   position: absolute;

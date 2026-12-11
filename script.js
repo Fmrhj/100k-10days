@@ -147,8 +147,8 @@
       const img = document.createElement('img');
       img.src = p.src;
       img.alt = p.alt || `Day ${i + 1}`;
-      img.width = 1600;
-      img.height = 1200;
+      img.width = p.w || 1600;   // optional "w"/"h" in manual.json for non-4:3 photos
+      img.height = p.h || 1200;
       if (i < photos.length - 1) img.loading = 'lazy';
       fig.appendChild(img);
       track.appendChild(fig);
