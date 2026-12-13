@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T18:04:28Z",
+  "updated": "2026-12-13T16:48:16Z",
   "runs": [
     {
       "id": 21275509534,
@@ -27,6 +27,24 @@
       "km": 12.54,
       "name": "100k/10days: day 3",
       "description": "rike g hardest one so far. Tons of love for the donated kms of Elke and Renate \ud83e\udef6."
+    },
+    {
+      "id": 21310609938,
+      "athlete": "a",
+      "date": "2026-12-11",
+      "time": "17:08",
+      "km": 10.34,
+      "name": "100k/10days: day 4",
+      "description": "Thank you Hermo and Jacke for the kms!"
+    },
+    {
+      "id": 21334097484,
+      "athlete": "a",
+      "date": "2026-12-13",
+      "time": "16:06",
+      "km": 12.47,
+      "name": "100k/10days: day",
+      "description": "White Berlin. Many thank to the sponsors: Helga, Stefan and Denise \ud83e\udef6"
     }
   ],
   "weather": {
@@ -438,14 +456,14 @@
         },
         "23": {
           "code": 3,
-          "temp": 2
+          "temp": 3
         }
       }
     },
     "2026-12-12": {
       "code": 61,
       "tmax": 3,
-      "tmin": 0,
+      "tmin": -1,
       "hours": {
         "00": {
           "code": 3,
@@ -453,42 +471,42 @@
         },
         "01": {
           "code": 3,
-          "temp": 1
+          "temp": 2
         },
         "02": {
           "code": 3,
           "temp": 1
         },
         "03": {
-          "code": 2,
+          "code": 3,
           "temp": 1
         },
         "04": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "05": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "06": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "07": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "08": {
-          "code": 2,
-          "temp": 0
-        },
-        "09": {
           "code": 3,
           "temp": 0
         },
-        "10": {
+        "09": {
           "code": 2,
+          "temp": 0
+        },
+        "10": {
+          "code": 3,
           "temp": 0
         },
         "11": {
@@ -497,97 +515,97 @@
         },
         "12": {
           "code": 3,
-          "temp": 0
+          "temp": 1
         },
         "13": {
           "code": 3,
-          "temp": 1
+          "temp": 2
         },
         "14": {
-          "code": 3,
-          "temp": 1
-        },
-        "15": {
-          "code": 61,
-          "temp": 1
-        },
-        "16": {
-          "code": 61,
-          "temp": 2
-        },
-        "17": {
-          "code": 61,
-          "temp": 2
-        },
-        "18": {
-          "code": 53,
-          "temp": 3
-        },
-        "19": {
-          "code": 53,
-          "temp": 3
-        },
-        "20": {
-          "code": 53,
-          "temp": 3
-        },
-        "21": {
           "code": 51,
           "temp": 2
         },
-        "22": {
-          "code": 3,
+        "15": {
+          "code": 61,
+          "temp": 3
+        },
+        "16": {
+          "code": 61,
+          "temp": 3
+        },
+        "17": {
+          "code": 61,
+          "temp": 3
+        },
+        "18": {
+          "code": 61,
+          "temp": 3
+        },
+        "19": {
+          "code": 61,
           "temp": 2
         },
-        "23": {
+        "20": {
           "code": 3,
           "temp": 1
+        },
+        "21": {
+          "code": 2,
+          "temp": 0
+        },
+        "22": {
+          "code": 2,
+          "temp": 0
+        },
+        "23": {
+          "code": 2,
+          "temp": 0
         }
       }
     },
     "2026-12-13": {
-      "code": 77,
+      "code": 80,
       "tmax": 1,
-      "tmin": 0,
+      "tmin": -1,
       "hours": {
         "00": {
-          "code": 3,
-          "temp": 1
+          "code": 2,
+          "temp": -1
         },
         "01": {
           "code": 3,
-          "temp": 1
+          "temp": -1
         },
         "02": {
           "code": 3,
-          "temp": 0
+          "temp": -1
         },
         "03": {
           "code": 3,
-          "temp": 0
+          "temp": -1
         },
         "04": {
           "code": 3,
           "temp": 0
         },
         "05": {
-          "code": 3,
+          "code": 71,
           "temp": 0
         },
         "06": {
-          "code": 3,
+          "code": 71,
           "temp": 0
         },
         "07": {
           "code": 71,
-          "temp": 0
+          "temp": -1
         },
         "08": {
           "code": 71,
           "temp": 0
         },
         "09": {
-          "code": 71,
+          "code": 73,
           "temp": 0
         },
         "10": {
@@ -595,7 +613,7 @@
           "temp": 0
         },
         "11": {
-          "code": 73,
+          "code": 71,
           "temp": 0
         },
         "12": {
@@ -607,39 +625,39 @@
           "temp": 0
         },
         "14": {
-          "code": 61,
-          "temp": 1
+          "code": 80,
+          "temp": 0
         },
         "15": {
           "code": 61,
           "temp": 1
         },
         "16": {
-          "code": 61,
+          "code": 80,
           "temp": 1
         },
         "17": {
-          "code": 61,
+          "code": 80,
           "temp": 1
         },
         "18": {
-          "code": 55,
-          "temp": 0
+          "code": 61,
+          "temp": 1
         },
         "19": {
-          "code": 77,
-          "temp": 0
+          "code": 61,
+          "temp": 1
         },
         "20": {
-          "code": 77,
-          "temp": 0
+          "code": 61,
+          "temp": 1
         },
         "21": {
-          "code": 77,
+          "code": 71,
           "temp": 0
         },
         "22": {
-          "code": 3,
+          "code": 53,
           "temp": 0
         },
         "23": {
@@ -650,35 +668,35 @@
     },
     "2026-12-14": {
       "code": 71,
-      "tmax": 0,
-      "tmin": -2,
+      "tmax": 2,
+      "tmin": -1,
       "hours": {
         "00": {
           "code": 3,
-          "temp": 0
+          "temp": -1
         },
         "01": {
-          "code": 71,
-          "temp": 0
+          "code": 3,
+          "temp": -1
         },
         "02": {
-          "code": 71,
-          "temp": 0
+          "code": 3,
+          "temp": -1
         },
         "03": {
-          "code": 71,
-          "temp": 0
+          "code": 3,
+          "temp": -1
         },
         "04": {
-          "code": 71,
+          "code": 3,
           "temp": -1
         },
         "05": {
-          "code": 71,
+          "code": 3,
           "temp": -1
         },
         "06": {
-          "code": 71,
+          "code": 3,
           "temp": -1
         },
         "07": {
@@ -686,234 +704,234 @@
           "temp": -1
         },
         "08": {
-          "code": 45,
+          "code": 3,
           "temp": -1
         },
         "09": {
-          "code": 2,
+          "code": 3,
           "temp": -1
         },
         "10": {
-          "code": 2,
+          "code": 3,
           "temp": -1
         },
         "11": {
-          "code": 1,
-          "temp": -1
+          "code": 3,
+          "temp": 0
         },
         "12": {
-          "code": 1,
+          "code": 3,
           "temp": 0
         },
         "13": {
-          "code": 1,
+          "code": 3,
           "temp": 0
         },
         "14": {
-          "code": 1,
+          "code": 3,
           "temp": 0
         },
         "15": {
-          "code": 1,
+          "code": 3,
           "temp": 0
         },
         "16": {
-          "code": 1,
+          "code": 3,
           "temp": 0
         },
         "17": {
-          "code": 0,
-          "temp": -1
+          "code": 71,
+          "temp": 0
         },
         "18": {
-          "code": 1,
-          "temp": -2
+          "code": 61,
+          "temp": 1
         },
         "19": {
-          "code": 1,
-          "temp": -2
+          "code": 61,
+          "temp": 1
         },
         "20": {
-          "code": 45,
-          "temp": -2
+          "code": 53,
+          "temp": 1
         },
         "21": {
-          "code": 45,
-          "temp": -2
+          "code": 53,
+          "temp": 1
         },
         "22": {
-          "code": 45,
-          "temp": -2
+          "code": 53,
+          "temp": 1
         },
         "23": {
-          "code": 45,
-          "temp": -2
+          "code": 61,
+          "temp": 2
         }
       }
     },
     "2026-12-15": {
       "code": 61,
-      "tmax": 4,
-      "tmin": -2,
+      "tmax": 8,
+      "tmin": 2,
       "hours": {
         "00": {
-          "code": 45,
-          "temp": -2
+          "code": 61,
+          "temp": 2
         },
         "01": {
-          "code": 45,
-          "temp": -2
+          "code": 61,
+          "temp": 3
         },
         "02": {
-          "code": 3,
-          "temp": -2
+          "code": 61,
+          "temp": 3
         },
         "03": {
-          "code": 3,
-          "temp": -2
+          "code": 61,
+          "temp": 3
         },
         "04": {
-          "code": 3,
-          "temp": -2
+          "code": 61,
+          "temp": 4
         },
         "05": {
-          "code": 3,
-          "temp": -2
+          "code": 61,
+          "temp": 4
         },
         "06": {
-          "code": 3,
-          "temp": -2
+          "code": 61,
+          "temp": 5
         },
         "07": {
-          "code": 3,
-          "temp": -2
+          "code": 61,
+          "temp": 5
         },
         "08": {
-          "code": 45,
-          "temp": -1
+          "code": 61,
+          "temp": 6
         },
         "09": {
-          "code": 45,
-          "temp": -1
+          "code": 61,
+          "temp": 7
         },
         "10": {
-          "code": 45,
-          "temp": 0
+          "code": 61,
+          "temp": 7
         },
         "11": {
-          "code": 3,
-          "temp": 0
+          "code": 61,
+          "temp": 8
         },
         "12": {
-          "code": 3,
-          "temp": 0
+          "code": 61,
+          "temp": 8
         },
         "13": {
-          "code": 3,
-          "temp": 0
+          "code": 61,
+          "temp": 8
         },
         "14": {
           "code": 61,
-          "temp": 1
+          "temp": 8
         },
         "15": {
           "code": 61,
-          "temp": 1
+          "temp": 8
         },
         "16": {
           "code": 61,
-          "temp": 1
+          "temp": 8
         },
         "17": {
-          "code": 61,
-          "temp": 1
+          "code": 3,
+          "temp": 8
         },
         "18": {
           "code": 61,
-          "temp": 2
+          "temp": 8
         },
         "19": {
-          "code": 61,
-          "temp": 2
+          "code": 3,
+          "temp": 8
         },
         "20": {
-          "code": 61,
-          "temp": 2
+          "code": 3,
+          "temp": 8
         },
         "21": {
-          "code": 61,
-          "temp": 3
+          "code": 3,
+          "temp": 8
         },
         "22": {
-          "code": 61,
-          "temp": 3
+          "code": 3,
+          "temp": 8
         },
         "23": {
-          "code": 61,
-          "temp": 4
+          "code": 3,
+          "temp": 8
         }
       }
     },
     "2026-12-16": {
-      "code": 61,
-      "tmax": 9,
+      "code": 3,
+      "tmax": 8,
       "tmin": 4,
       "hours": {
         "00": {
-          "code": 61,
-          "temp": 4
+          "code": 3,
+          "temp": 8
         },
         "01": {
-          "code": 61,
-          "temp": 5
+          "code": 3,
+          "temp": 8
         },
         "02": {
-          "code": 61,
-          "temp": 6
+          "code": 3,
+          "temp": 7
         },
         "03": {
-          "code": 61,
+          "code": 3,
           "temp": 7
         },
         "04": {
-          "code": 61,
-          "temp": 8
+          "code": 3,
+          "temp": 7
         },
         "05": {
-          "code": 55,
-          "temp": 8
+          "code": 2,
+          "temp": 6
         },
         "06": {
-          "code": 55,
-          "temp": 8
+          "code": 3,
+          "temp": 6
         },
         "07": {
-          "code": 55,
-          "temp": 9
+          "code": 3,
+          "temp": 6
         },
         "08": {
           "code": 3,
-          "temp": 9
+          "temp": 6
         },
         "09": {
           "code": 3,
-          "temp": 9
+          "temp": 5
         },
         "10": {
           "code": 3,
-          "temp": 9
+          "temp": 6
         },
         "11": {
           "code": 3,
-          "temp": 9
+          "temp": 6
         },
         "12": {
           "code": 3,
-          "temp": 9
+          "temp": 7
         },
         "13": {
-          "code": 3,
-          "temp": 9
+          "code": 2,
+          "temp": 7
         },
         "14": {
           "code": 3,
@@ -925,138 +943,138 @@
         },
         "16": {
           "code": 3,
-          "temp": 8
+          "temp": 7
         },
         "17": {
-          "code": 3,
-          "temp": 8
+          "code": 2,
+          "temp": 7
         },
         "18": {
-          "code": 3,
-          "temp": 8
+          "code": 1,
+          "temp": 6
         },
         "19": {
-          "code": 3,
-          "temp": 7
+          "code": 1,
+          "temp": 5
         },
         "20": {
-          "code": 3,
-          "temp": 7
+          "code": 1,
+          "temp": 5
         },
         "21": {
-          "code": 3,
-          "temp": 7
+          "code": 1,
+          "temp": 5
         },
         "22": {
-          "code": 3,
-          "temp": 6
+          "code": 1,
+          "temp": 4
         },
         "23": {
-          "code": 45,
-          "temp": 6
+          "code": 2,
+          "temp": 4
         }
       }
     },
     "2026-12-17": {
-      "code": 45,
-      "tmax": 8,
-      "tmin": 5,
+      "code": 3,
+      "tmax": 5,
+      "tmin": 3,
       "hours": {
         "00": {
-          "code": 45,
-          "temp": 5
+          "code": 2,
+          "temp": 4
         },
         "01": {
-          "code": 45,
-          "temp": 5
+          "code": 2,
+          "temp": 4
         },
         "02": {
           "code": 3,
-          "temp": 5
+          "temp": 3
         },
         "03": {
           "code": 3,
-          "temp": 5
+          "temp": 3
         },
         "04": {
           "code": 3,
-          "temp": 5
+          "temp": 3
         },
         "05": {
           "code": 3,
-          "temp": 6
+          "temp": 3
         },
         "06": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "07": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "08": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "09": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "10": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "11": {
           "code": 3,
-          "temp": 7
+          "temp": 4
         },
         "12": {
           "code": 3,
-          "temp": 7
+          "temp": 5
         },
         "13": {
           "code": 3,
-          "temp": 8
+          "temp": 5
         },
         "14": {
-          "code": 2,
-          "temp": 8
+          "code": 3,
+          "temp": 5
         },
         "15": {
-          "code": 2,
-          "temp": 7
+          "code": 3,
+          "temp": 5
         },
         "16": {
-          "code": 2,
-          "temp": 7
+          "code": 3,
+          "temp": 5
         },
         "17": {
           "code": 3,
-          "temp": 7
+          "temp": 5
         },
         "18": {
           "code": 3,
-          "temp": 7
+          "temp": 4
         },
         "19": {
           "code": 3,
-          "temp": 7
+          "temp": 4
         },
         "20": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "21": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "22": {
           "code": 3,
-          "temp": 6
+          "temp": 4
         },
         "23": {
           "code": 3,
-          "temp": 6
+          "temp": 3
         }
       }
     }
