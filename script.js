@@ -51,12 +51,6 @@
     renderTitle(cfg);
     renderCountdown(cfg);
     renderGallery(manual.photos || []);
-    // "accent": "lime" | "pink" (names of palette colours in style.css) or a hex like "#ffcc00".
-    if (manual.accent) {
-      const a = String(manual.accent).trim();
-      const value = /^#[0-9a-f]{3,8}$/i.test(a) ? a : /^[a-z]+$/i.test(a) ? `var(--${a})` : '';
-      if (value) document.documentElement.style.setProperty('--accent', value);
-    }
     renderTicker(manual.ticker || []);
     renderDonation(manual.donation || {});
     $('updated').textContent = data.updated ? new Date(data.updated).toLocaleString() : 'never';
