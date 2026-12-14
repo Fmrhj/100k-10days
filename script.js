@@ -320,6 +320,12 @@
   };
 
   // Small hand-drawn face in the accent colour, like the smileys in the photos.
+  // Short names usable as a mood in manual.json, e.g. "2026-12-14": ":owl".
+  const EMOJI = {
+    owl: '🦉', heart: '❤️', fire: '🔥', snow: '❄️', snowflake: '❄️', rain: '🌧️',
+    tired: '😴', party: '🥳', muscle: '💪', rocket: '🚀', star: '⭐', ghost: '👻',
+  };
+
   function moodFace(level) {
     const m = MOODS[level];
     const NS = 'http://www.w3.org/2000/svg';
@@ -351,7 +357,11 @@
   function runMeta(r) {
     const level = Number(r.mood);
     const hasMood = Number.isInteger(level) && MOODS[level];
-    if (!r.weather && !hasMood) return null;
+    // Text mood: a name like ":owl" (see EMOJI) or any emoji pasted directly, e.g. "🦉".
+    const emoji = !hasMood && typeof r.mood === 'string' && r.mood.trim()
+      ? EMOJI[r.mood.trim().replace(/^:|:$/g, '').toLowerCase()] || r.mood.trim()
+      : '';
+    if (!r.weather && !hasMood && !emoji) return null;
     const meta = document.createElement('span');
     meta.className = 'run-meta';
     if (r.weather) {
@@ -375,6 +385,14 @@
       meta.appendChild(w);
     }
     if (hasMood) meta.appendChild(moodFace(level));
+    if (emoji) {
+      const e = document.createElement('span');
+      e.className = 'mood-emoji';
+      e.setAttribute('role', 'img');
+      e.setAttribute('aria-label', `Mood: ${r.mood.trim().replace(/^:|:$/g, '')}`);
+      e.textContent = emoji;
+      meta.appendChild(e);
+    }
     return meta;
   }
 

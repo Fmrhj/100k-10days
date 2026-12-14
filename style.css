@@ -3,8 +3,8 @@
   --fg: #f2f2f2;
   /* Page colour. Saved alternatives from the day photos:
      lime #c6ff6b (day 1), pink #fcaed6 (day 2), yellow #ffff8c (day 3),
-     red #f92525 (day 4), turquoise #09bab1 (day 6). */
-  --accent: #09bab1;      /* day 6 lettering turquoise (day 5 green was #c7f995) */
+     red #f92525 (day 4), green #c7f995 (day 5), turquoise #09bab1 (day 6). */
+  --accent: #d8027b;      /* day 7 lettering magenta */
   --dim: #8a8a8a;
   --hand: "Gochi Hand", "Comic Sans MS", cursive;
   --marker: "Permanent Marker", "Marker Felt", "Comic Sans MS", cursive;
@@ -190,6 +190,7 @@ dialog::backdrop { background: rgba(0, 0, 0, .7); }
 .run-meta { display: flex; align-items: center; gap: 12px; margin-top: 4px; }
 .run-meta .weather { display: inline-flex; align-items: center; gap: 4px; color: var(--fg); }
 .mood { width: 26px; height: 26px; flex: none; }
+.mood-emoji { font-size: 24px; line-height: 1; }
 .mood .line { fill: none; stroke: var(--accent); stroke-width: 2.2; stroke-linecap: round; }
 .mood .dot, .mood .line.grin { fill: var(--accent); }
 .sr-only {
