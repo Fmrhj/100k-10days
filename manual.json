@@ -38,7 +38,9 @@
     { "src": "assets/days/day04.JPG", "w": 2510, "h": 1200, "alt": "Day 4 in red marker. Left: Rieke in red light with a hand-drawn waving ghost, 59 - 11 = 48. Right: Fernando on a bridge over the railway at night, with the text: Day 04: Wedding ist Beste" },
     { "src": "assets/days/day05.JPG", "w": 1179, "h": 1179, "alt": "A person walking through a snowy garden with a huge kale plant on their back, with green hand-drawn lettering: 48 - 3 = 45k, DAY 5/10" },
     { "src": "assets/days/day06.JPG", "w": 2100, "h": 1576, "alt": "A snowy park at night with a bare tree and a spruce, with turquoise hand-drawn lettering: Day 06" },
-    { "src": "assets/days/day07.JPG", "w": 1200, "h": 1600, "alt": "An owl hidden in a tree, circled with little magenta marks, with magenta hand-drawn lettering: DAY 07/10, -17KM" }
+    { "src": "assets/days/day07.JPG", "w": 1200, "h": 1600, "alt": "An owl hidden in a tree, circled with little magenta marks, with magenta hand-drawn lettering: DAY 07/10, -17KM" },
+    { "src": "assets/days/day08.jpg", "w": 1179, "h": 885, "alt": "Rieke taking a selfie with a peace sign, plants behind her, orange hand-drawn lettering: 28 - 12 = 16, Day 08/10, and little yellow suns on her cheeks" },
+    { "src": "assets/days/day09.jpg", "w": 1600, "h": 1200, "alt": "A wide empty runway under a blue sky with coral hand-drawn lettering: Day 09/10, DRY FEET with a smiley, and 16 - 9 = 7" }
   ],
   "ticker": [
     "Welcome to the 100 KM in 10 DAYS challenge",
@@ -46,8 +48,8 @@
     "All donations contribute to supporting local social initiatives"
   ],
   "moods": {
-    "b": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 3, "2026-12-11": 4, "2026-12-12": 5, "2026-12-14": ":owl"},
-    "a": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 2, "2026-12-11": 4, "2026-12-13": 5, "2026-12-14": ":owl"}
+    "b": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 3, "2026-12-11": 4, "2026-12-12": 5, "2026-12-14": ":owl", "2026-12-16": 5},
+    "a": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 2, "2026-12-11": 4, "2026-12-13": 5, "2026-12-14": ":owl", "2026-12-15": 5, "2026-12-16": 5}
   },
   "runs": [
     { "athlete": "b", "date": "2026-12-08", "km": 17, "name": "100-17=83k", "description": "Kilometers donated by: Horst, marie-Theres.\n\nForgot to start the watch so plus 2k"},
@@ -55,6 +57,8 @@
     { "athlete": "b", "date": "2026-12-10", "km": 12.43, "name": "71-12=59k", "description": "Kms donated by: Elke Glaser, Renate Stalf, Tomek(hbd), Rike Neb, Agnes Glinkowski\n\nThank you :)"},
     { "athlete": "b", "date": "2026-12-11", "km": 11, "name": "59-11=48", "description": "Kms donated by: Agnes, Michael, Sonja Tworek & papa \n\nThank you :)"},
     { "athlete": "b", "date": "2026-12-12", "time": "13:24", "km": 3.11, "name": "49-3=45k", "description": "Km's donated by Helga and Stefan ❤️" },
-    { "athlete": "b", "date": "2026-12-14", "time": "12:12", "km": 17.22, "name": "45-17=28", "description": "Km's donated by Helga and Stefan, Margit and Claus, Jochen Weber, Michael, Danke :)" }
+    { "athlete": "b", "date": "2026-12-14", "time": "12:12", "km": 17.22, "name": "45-17=28", "description": "Km's donated by Helga and Stefan, Margit and Claus, Jochen Weber, Michael, Danke :)" },
+    { "athlete": "b", "date": "2026-12-15", "km": 12.01, "name": "28-12=16", "description": "Km's donated by: Margit & Claus Lacher, Mama & Papa Danke :)" },
+    { "athlete": "b", "date": "2026-12-16", "km": 9.01, "name": "16-9=7", "description": "km 84-93, Day09, Km's donated by: Horst & Marie-theres Glaser, Johannes Oppenheimer, Denia Rodriguez, FUCKAFD" }
   ]
 }

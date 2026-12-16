@@ -3,8 +3,9 @@
   --fg: #f2f2f2;
   /* Page colour. Saved alternatives from the day photos:
      lime #c6ff6b (day 1), pink #fcaed6 (day 2), yellow #ffff8c (day 3),
-     red #f92525 (day 4), green #c7f995 (day 5), turquoise #09bab1 (day 6). */
-  --accent: #d8027b;      /* day 7 lettering magenta */
+     red #f92525 (day 4), green #c7f995 (day 5), turquoise #09bab1 (day 6),
+     magenta #d8027b (day 7). */
+  --accent: #fb7a5b;      /* day 9 lettering coral */
   --dim: #8a8a8a;
   --hand: "Gochi Hand", "Comic Sans MS", cursive;
   --marker: "Permanent Marker", "Marker Felt", "Comic Sans MS", cursive;
