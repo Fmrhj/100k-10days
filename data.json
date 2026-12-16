@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:21:12Z",
+  "updated": "2026-12-16T10:55:20Z",
   "runs": [
     {
       "id": 21275509534,
@@ -54,6 +54,15 @@
       "km": 15.26,
       "name": "100k/10days: day 7",
       "description": "With rike g . \ud83e\udd89\ud83e\udd89\ud83e\udd89Vielen Dank an Sabine f\u00fcr die Kilometer! Gro\u00dfartige Unterst\u00fctzung."
+    },
+    {
+      "id": 21364401375,
+      "athlete": "a",
+      "date": "2026-12-16",
+      "time": "10:21",
+      "km": 12.94,
+      "name": "100k/10days: day 9",
+      "description": "Vielen Dank an Sabine und Jan \u2764\ufe0f\u2764\ufe0f\u2764\ufe0f"
     }
   ],
   "weather": {
@@ -899,7 +908,7 @@
           "temp": 10
         },
         "03": {
-          "code": 3,
+          "code": 61,
           "temp": 10
         },
         "04": {
@@ -907,11 +916,11 @@
           "temp": 9
         },
         "05": {
-          "code": 53,
+          "code": 61,
           "temp": 9
         },
         "06": {
-          "code": 3,
+          "code": 61,
           "temp": 9
         },
         "07": {
@@ -923,15 +932,15 @@
           "temp": 8
         },
         "09": {
-          "code": 3,
+          "code": 2,
           "temp": 8
         },
         "10": {
-          "code": 3,
+          "code": 2,
           "temp": 8
         },
         "11": {
-          "code": 3,
+          "code": 2,
           "temp": 8
         },
         "12": {
@@ -940,46 +949,46 @@
         },
         "13": {
           "code": 2,
-          "temp": 9
+          "temp": 10
         },
         "14": {
-          "code": 2,
-          "temp": 9
+          "code": 3,
+          "temp": 10
         },
         "15": {
-          "code": 2,
-          "temp": 9
+          "code": 3,
+          "temp": 10
         },
         "16": {
-          "code": 2,
-          "temp": 8
+          "code": 3,
+          "temp": 9
         },
         "17": {
           "code": 2,
-          "temp": 8
+          "temp": 9
         },
         "18": {
           "code": 2,
-          "temp": 7
+          "temp": 8
         },
         "19": {
-          "code": 1,
+          "code": 2,
           "temp": 7
         },
         "20": {
           "code": 1,
-          "temp": 6
+          "temp": 7
         },
         "21": {
           "code": 1,
           "temp": 6
         },
         "22": {
-          "code": 2,
+          "code": 0,
           "temp": 5
         },
         "23": {
-          "code": 2,
+          "code": 1,
           "temp": 5
         }
       }
@@ -987,10 +996,10 @@
     "2026-12-17": {
       "code": 3,
       "tmax": 8,
-      "tmin": 4,
+      "tmin": 3,
       "hours": {
         "00": {
-          "code": 3,
+          "code": 2,
           "temp": 5
         },
         "01": {
@@ -998,15 +1007,15 @@
           "temp": 4
         },
         "02": {
-          "code": 2,
+          "code": 3,
           "temp": 4
         },
         "03": {
-          "code": 2,
+          "code": 3,
           "temp": 4
         },
         "04": {
-          "code": 3,
+          "code": 2,
           "temp": 4
         },
         "05": {
@@ -1014,35 +1023,35 @@
           "temp": 4
         },
         "06": {
-          "code": 3,
+          "code": 1,
           "temp": 4
         },
         "07": {
-          "code": 3,
-          "temp": 4
+          "code": 1,
+          "temp": 3
         },
         "08": {
-          "code": 2,
-          "temp": 4
+          "code": 0,
+          "temp": 3
         },
         "09": {
-          "code": 2,
-          "temp": 4
+          "code": 0,
+          "temp": 3
         },
         "10": {
-          "code": 2,
+          "code": 1,
           "temp": 4
         },
         "11": {
-          "code": 3,
+          "code": 2,
           "temp": 6
         },
         "12": {
-          "code": 3,
+          "code": 2,
           "temp": 6
         },
         "13": {
-          "code": 3,
+          "code": 2,
           "temp": 7
         },
         "14": {
@@ -1050,40 +1059,40 @@
           "temp": 8
         },
         "15": {
-          "code": 3,
+          "code": 2,
           "temp": 8
         },
         "16": {
-          "code": 3,
+          "code": 2,
           "temp": 8
         },
         "17": {
           "code": 3,
-          "temp": 8
+          "temp": 7
         },
         "18": {
           "code": 3,
-          "temp": 8
+          "temp": 7
         },
         "19": {
           "code": 3,
           "temp": 7
         },
         "20": {
-          "code": 3,
-          "temp": 7
+          "code": 2,
+          "temp": 6
         },
         "21": {
           "code": 3,
-          "temp": 7
+          "temp": 6
         },
         "22": {
           "code": 3,
-          "temp": 7
+          "temp": 5
         },
         "23": {
           "code": 3,
-          "temp": 6
+          "temp": 5
         }
       }
     }
