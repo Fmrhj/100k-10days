@@ -13,7 +13,7 @@ Test the Strava sync locally (writes data.json, so use real secrets or expect it
     uv run --env-file .env scripts/sync_strava.py
 
 ## Edit
-- Rieke's runs (no Strava): add one line per run to `runs` in `manual.json`, e.g.
+- Rike's runs (no Strava): add one line per run to `runs` in `manual.json`, e.g.
   `{ "athlete": "b", "date": "2026-12-09", "km": 12.5, "name": "Run" }`. Dates must fall inside the challenge window. Manual runs are not deduplicated, so one line per run.
 - Bar order: `"order": ["b", "a", "together"]` in `manual.json` sets the order of all bars, top to bottom. `together` is the combined bar; leave it out to keep it on top.
 - `manual.json`: challenge dates, names, face image paths, donation text, ticker, and hand-added runs (`athlete` is `a` or `b`).

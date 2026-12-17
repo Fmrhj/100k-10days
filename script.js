@@ -51,6 +51,7 @@
     renderTitle(cfg);
     renderCountdown(cfg);
     renderGallery(manual.photos || []);
+    renderThanks(manual.thanks);
     renderTicker(manual.ticker || []);
     renderDonation(manual.donation || {});
     $('updated').textContent = data.updated ? new Date(data.updated).toLocaleString() : 'never';
@@ -189,6 +190,82 @@
     requestAnimationFrame(() => go(current, false));
   }
 
+  // Thank-you message from manual.thanks, switchable EN / DE / ES. Choice is remembered.
+  function renderThanks(t) {
+    const langs = t && t.text ? Object.keys(t.text) : [];
+    if (!langs.length) return;
+    const body = $('thanks-body');
+    const buttons = [...document.querySelectorAll('.lang-switch button')];
+    const show = (lang) => {
+      if (!t.text[lang]) lang = langs[0];
+      const x = t.text[lang];
+      body.textContent = '';
+      body.lang = lang;
+      const p = (text, cls) => {
+        const el = document.createElement('p');
+        if (cls) el.className = cls;
+        el.textContent = text;
+        body.appendChild(el);
+        return el;
+      };
+      p(x.hello);
+      p(x.done, 'strong');
+      p(x.feet);
+      p(x.total);
+      const ul = document.createElement('ul');
+      ul.className = 'arrows';
+      for (const name of t.charities || []) {
+        const li = document.createElement('li');
+        li.textContent = name;
+        const receipt = (t.receipts || {})[name];
+        if (receipt) {
+          const a = document.createElement('a');
+          a.className = 'receipt-link';
+          a.href = receipt;
+          a.target = '_blank';
+          a.rel = 'noopener';
+          const label = `${x.receipt || 'Receipt'}: ${name}`;
+          a.title = label;
+          a.setAttribute('aria-label', label);
+          // Open in the same closeable box as the run log; the plain link is the fallback.
+          a.addEventListener('click', (e) => {
+            e.preventDefault();
+            $('dlg-title').textContent = label;
+            const dlgBody = $('dlg-body');
+            dlgBody.textContent = '';
+            const img = document.createElement('img');
+            img.className = 'receipt-img';
+            img.src = receipt;
+            img.alt = label;
+            dlgBody.appendChild(img);
+            $('dlg').classList.add('wide');
+            $('dlg').showModal();
+          });
+          // Receipt icon: paper slip with a torn zigzag bottom and three lines
+          a.innerHTML = '<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">'
+            + '<path d="M6 2.5h12v19l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5z"/>'
+            + '<path d="M9 7.5h6M9 11h6M9 14.5h4"/></svg>';
+          li.append(' ', a);
+        }
+        ul.appendChild(li);
+      }
+      body.appendChild(ul);
+      p(x.thanks, 'strong big');
+      p((t.donors || []).join(', ') + '.');
+      if (x.greet) p(x.greet, 'greet'); // closing line, e.g. holiday wishes
+      buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.lang === lang)));
+      try { localStorage.setItem('thanksLang', lang); } catch (e) { /* private mode: just don't remember */ }
+    };
+    buttons.forEach((b) => {
+      if (!t.text[b.dataset.lang]) b.hidden = true;
+      b.addEventListener('click', () => show(b.dataset.lang));
+    });
+    let saved = null;
+    try { saved = localStorage.getItem('thanksLang'); } catch (e) { /* ignore */ }
+    show(saved || langs[0]);
+    $('thanks').hidden = false;
+  }
+
   function renderTicker(items) {
     const text = items.join('   ***   ');
     $('ticker').textContent = text || 'Welcome!';
@@ -232,7 +309,7 @@
       $('donate-how').hidden = false;
     }
     if (/^https?:\/\//.test(d.link || '')) {
-      $('pledge-text').textContent = d.link_text || 'You can participate donating per kilometer:';
+      $('pledge-text').textContent = d.link_text || 'You can take part by donating per kilometer:';
       $('pledge-link').href = d.link;
       if (d.link_label) $('pledge-link').textContent = d.link_label;
       $('donate-pledge').hidden = false;
@@ -398,6 +475,7 @@
 
   function showRuns(name, km, goal, runs) {
     $('dlg-title').textContent = `${name} - Run log`;
+    $('dlg').classList.remove('wide'); // a receipt may have widened it
     const body = $('dlg-body');
     body.textContent = '';
     const p = document.createElement('p');

@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Gochi+Hand&family=Permanent+Marker&display=swap" rel="stylesheet">
   <!-- bump ?v= after editing style.css or script.js so browsers drop their cached copy -->
-  <link rel="stylesheet" href="style.css?v=4">
+  <link rel="stylesheet" href="style.css?v=11">
 </head>
 <body>
   <canvas id="confetti" aria-hidden="true"></canvas>
@@ -23,6 +23,18 @@
   <main class="page">
     <header>
       <h1 id="title" class="outline">100 KM IN 10 DAYS</h1>
+      <section class="thanks" id="thanks" aria-label="Thank you message" hidden>
+        <img class="thanks-img" src="assets/days/day10_flowerpic.JPG" width="858" height="1280"
+             alt="A big colourful bouquet of flowers against a blue wall">
+        <div class="thanks-text">
+          <div class="lang-switch" role="group" aria-label="Language">
+            <button type="button" data-lang="en" aria-pressed="true">EN</button>
+            <button type="button" data-lang="de" aria-pressed="false">DE</button>
+            <button type="button" data-lang="es" aria-pressed="false">ES</button>
+          </div>
+          <div id="thanks-body" aria-live="polite"></div>
+        </div>
+      </section>
       <section class="gallery" aria-roledescription="carousel" aria-label="Photos of each day">
         <div class="gallery-track" id="gallery-track" tabindex="0"></div>
         <button class="gal-btn prev" type="button" id="gal-prev" aria-label="Previous day">&lsaquo;</button>
@@ -74,6 +86,6 @@
     <form method="dialog"><button class="btn" autofocus>OK</button></form>
   </dialog>
 
-  <script src="script.js?v=4"></script>
+  <script src="script.js?v=11"></script>
 </body>
 </html>

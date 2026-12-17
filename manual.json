@@ -8,7 +8,7 @@
   },
   "order": ["b", "a", "together"],
   "athletes": {
-    "b": { "name": "RIEKE",   "face": "faces/rieke_2.jpg" },
+    "b": { "name": "RIKE",   "face": "faces/rieke_2.jpg" },
     "a": { "name": "FERNANDO", "face": "faces/fernando_2.jpg" }
   },
   "donation": {
@@ -31,16 +31,77 @@
         "about": "Keeps the AfD on its toes, from pushing for a party ban to funding local groups that defend democracy." }
     ]
   },
+  "thanks": {
+    "charities": [
+      "Campact",
+      "Polylux"
+    ],
+    "donors": [
+      "Friu Theilacker",
+      "Elke Glaser & Renate Stalf",
+      "Margit & Claus Lacher",
+      "Denia Rodriguez",
+      "Jochen Weber",
+      "Sabine Brehme",
+      "Denise Brehme",
+      "Helga & Stefan Tworek",
+      "Rike Neb",
+      "Marie-Theres & Horst Glaser",
+      "Agnes Glinkowski",
+      "Johannes Oppenheimer",
+      "Jan Glaser",
+      "Jacke Godoy",
+      "Hermo Zepeda",
+      "Tomek Ness",
+      "Neil Burdock",
+      "Michael"
+    ],
+    "text": {
+      "en": {
+        "hello": "Dear friends,",
+        "done": "Day 10/10 ✓ and km 100/100 ✓",
+        "feet": "Wet feet every day.",
+        "total": "The total of 500 € has been split equally and donated to:",
+        "thanks": "A big thank you to all donors:",
+        "greet": "Merry Christmas ⛄ and happy new year to all.",
+        "receipt": "Donation receipt"
+      },
+      "de": {
+        "hello": "Liebe Freund*innen,",
+        "done": "Tag 10/10 ✓ und km 100/100 ✓",
+        "feet": "Jeden Tag nasse Füße.",
+        "total": "Insgesamt 500 € wurden zu gleichen Teilen gespendet an:",
+        "thanks": "Ein großes Dankeschön an alle Spender*innen:",
+        "greet": "Frohe Weihnachten ⛄ und einen guten Rutsch an alle",
+        "receipt": "Spendenbeleg"
+      },
+      "es": {
+        "hello": "Queridos amigos y amigas:",
+        "done": "Día 10/10 ✓ y km 100/100 ✓",
+        "feet": "Patas mojadas todos los días.",
+        "total": "El total de 500 € se repartió a partes iguales y se donó a:",
+        "thanks": "Muchísimas gracias a todas las personas que donaron:",
+        "greet": "Feliz Navidad ⛄ y un próspero año nuevo para tod@s",
+        "receipt": "Comprobante de donación"
+      }
+    },
+    "receipts": {
+      "Campact": "assets/days/receipt_campact.jpg",
+      "Polylux": "assets/days/receipt_polylux.jpg"
+    }
+  },
   "photos": [
-    { "src": "assets/days/day01.jpg", "alt": "Rieke and Fernando smiling on day 1, with hand-drawn lime lettering: 100 - 17 = 83, DAY 1/10" },
-    { "src": "assets/days/day02.jpg", "alt": "Rieke and Fernando in the rain on day 2, with hand-drawn pink lettering: 83 - 12 = 71, DAY 02/10" },
-    { "src": "assets/days/day03.JPG", "alt": "Rieke and Fernando running in the dark and rain on day 3, with blue hand-drawn lettering: 71 - 12 = 59, DAY 03/10, yellow smileys and two little umbrellas over Fernando's eyes" },
-    { "src": "assets/days/day04.JPG", "w": 2510, "h": 1200, "alt": "Day 4 in red marker. Left: Rieke in red light with a hand-drawn waving ghost, 59 - 11 = 48. Right: Fernando on a bridge over the railway at night, with the text: Day 04: Wedding ist Beste" },
+    { "src": "assets/days/day01.jpg", "alt": "Rike and Fernando smiling on day 1, with hand-drawn lime lettering: 100 - 17 = 83, DAY 1/10" },
+    { "src": "assets/days/day02.jpg", "alt": "Rike and Fernando in the rain on day 2, with hand-drawn pink lettering: 83 - 12 = 71, DAY 02/10" },
+    { "src": "assets/days/day03.JPG", "alt": "Rike and Fernando running in the dark and rain on day 3, with blue hand-drawn lettering: 71 - 12 = 59, DAY 03/10, yellow smileys and two little umbrellas over Fernando's eyes" },
+    { "src": "assets/days/day04.JPG", "w": 2510, "h": 1200, "alt": "Day 4 in red marker. Left: Rike in red light with a hand-drawn waving ghost, 59 - 11 = 48. Right: Fernando on a bridge over the railway at night, with the text: Day 04: Wedding ist Beste" },
     { "src": "assets/days/day05.JPG", "w": 1179, "h": 1179, "alt": "A person walking through a snowy garden with a huge kale plant on their back, with green hand-drawn lettering: 48 - 3 = 45k, DAY 5/10" },
     { "src": "assets/days/day06.JPG", "w": 2100, "h": 1576, "alt": "A snowy park at night with a bare tree and a spruce, with turquoise hand-drawn lettering: Day 06" },
     { "src": "assets/days/day07.JPG", "w": 1200, "h": 1600, "alt": "An owl hidden in a tree, circled with little magenta marks, with magenta hand-drawn lettering: DAY 07/10, -17KM" },
-    { "src": "assets/days/day08.jpg", "w": 1179, "h": 885, "alt": "Rieke taking a selfie with a peace sign, plants behind her, orange hand-drawn lettering: 28 - 12 = 16, Day 08/10, and little yellow suns on her cheeks" },
-    { "src": "assets/days/day09.jpg", "w": 1600, "h": 1200, "alt": "A wide empty runway under a blue sky with coral hand-drawn lettering: Day 09/10, DRY FEET with a smiley, and 16 - 9 = 7" }
+    { "src": "assets/days/day08.jpg", "w": 1179, "h": 885, "alt": "Rike taking a selfie with a peace sign, plants behind her, orange hand-drawn lettering: 28 - 12 = 16, Day 08/10, and little yellow suns on her cheeks" },
+    { "src": "assets/days/day09.jpg", "w": 1600, "h": 1200, "alt": "A wide empty runway under a blue sky with coral hand-drawn lettering: Day 09/10, DRY FEET with a smiley, and 16 - 9 = 7" },
+    { "src": "assets/days/day10_1.jpg", "w": 1600, "h": 1200, "alt": "Fernando and Rike standing together on the runway at dusk, with hand-drawn lettering: Day 10/10 done, 100k done, -8 and -7" },
+    { "src": "assets/days/day10_2.jpg", "w": 1200, "h": 1600, "alt": "Two glasses of beer with smiley faces drawn on the foam and a croissant on a small plate, with hand-drawn purple lettering: Thank you" }
   ],
   "ticker": [
     "Welcome to the 100 KM in 10 DAYS challenge",
@@ -48,17 +109,19 @@
     "All donations contribute to supporting local social initiatives"
   ],
   "moods": {
-    "b": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 3, "2026-12-11": 4, "2026-12-12": 5, "2026-12-14": ":owl", "2026-12-16": 5},
-    "a": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 2, "2026-12-11": 4, "2026-12-13": 5, "2026-12-14": ":owl", "2026-12-15": 5, "2026-12-16": 5}
+    "b": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 3, "2026-12-11": 4, "2026-12-12": 5, "2026-12-14": ":owl", "2026-12-16": 5, "2026-12-17": 5},
+    "a": { "2026-12-08": 5, "2026-12-09": 4 , "2026-12-10": 2, "2026-12-11": 4, "2026-12-13": 5, "2026-12-14": ":owl", "2026-12-15": 5, "2026-12-16": 5, "2026-12-17": 5}
   },
   "runs": [
-    { "athlete": "b", "date": "2026-12-08", "km": 17, "name": "100-17=83k", "description": "Kilometers donated by: Horst, marie-Theres.\n\nForgot to start the watch so plus 2k"},
-    { "athlete": "b", "date": "2026-12-09", "km": 12.15, "name": "83-12=71k", "description": "Kilometers donated by: Marie-Theres, Fernando, Elke & Renate\n\nThank you"},
-    { "athlete": "b", "date": "2026-12-10", "km": 12.43, "name": "71-12=59k", "description": "Kms donated by: Elke Glaser, Renate Stalf, Tomek(hbd), Rike Neb, Agnes Glinkowski\n\nThank you :)"},
-    { "athlete": "b", "date": "2026-12-11", "km": 11, "name": "59-11=48", "description": "Kms donated by: Agnes, Michael, Sonja Tworek & papa \n\nThank you :)"},
-    { "athlete": "b", "date": "2026-12-12", "time": "13:24", "km": 3.11, "name": "49-3=45k", "description": "Km's donated by Helga and Stefan ❤️" },
-    { "athlete": "b", "date": "2026-12-14", "time": "12:12", "km": 17.22, "name": "45-17=28", "description": "Km's donated by Helga and Stefan, Margit and Claus, Jochen Weber, Michael, Danke :)" },
-    { "athlete": "b", "date": "2026-12-15", "km": 12.01, "name": "28-12=16", "description": "Km's donated by: Margit & Claus Lacher, Mama & Papa Danke :)" },
-    { "athlete": "b", "date": "2026-12-16", "km": 9.01, "name": "16-9=7", "description": "km 84-93, Day09, Km's donated by: Horst & Marie-theres Glaser, Johannes Oppenheimer, Denia Rodriguez, FUCKAFD" }
+    { "athlete": "b", "date": "2026-12-08", "km": 17, "name": "100k/10days: 100-17=83k", "description": "Kilometers donated by: Horst, marie-Theres.\n\nForgot to start the watch so plus 2k"},
+    { "athlete": "b", "date": "2026-12-09", "km": 12.15, "name": "100k/10days: 83-12=71k", "description": "Kilometers donated by: Marie-Theres, Fernando, Elke & Renate\n\nThank you"},
+    { "athlete": "b", "date": "2026-12-10", "km": 12.43, "name": "100k/10days: 71-12=59k", "description": "Kms donated by: Elke Glaser, Renate Stalf, Tomek(hbd), Rike Neb, Agnes Glinkowski\n\nThank you :)"},
+    { "athlete": "b", "date": "2026-12-11", "km": 11, "name": "100k/10days: 59-11=48", "description": "Kms donated by: Agnes, Michael, Sonja Tworek & papa \n\nThank you :)"},
+    { "athlete": "b", "date": "2026-12-12", "time": "13:24", "km": 3.11, "name": "100k/10days: 49-3=45k", "description": "Km's donated by Helga and Stefan ❤️" },
+    { "athlete": "b", "date": "2026-12-14", "time": "12:12", "km": 17.22, "name": "100k/10days: 45-17=28", "description": "Km's donated by Helga and Stefan, Margit and Claus, Jochen Weber, Michael, Danke :)" },
+    { "athlete": "b", "date": "2026-12-15", "km": 12.01, "name": "100k/10days: 28-12=16", "description": "Km's donated by: Margit & Claus Lacher, Mama & Papa Danke :)" },
+    { "athlete": "b", "date": "2026-12-16", "km": 9.01, "name": "100k/10days: 16-9=7", "description": "km 84-93, Day09, Km's donated by: Horst & Marie-theres Glaser, Johannes Oppenheimer, Denia Rodriguez, FUCKAFD" },
+    { "athlete": "b", "date": "2026-12-17", "km": 7.00, "name": "100k/10days: 7-7=0", "description": "Last Km's donated by Friu, Margit & Claus, Neil Burdock\n\nThank you" }
+
   ]
 }
