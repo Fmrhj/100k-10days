@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T09:45:39Z",
+  "updated": "2026-12-17T15:41:28Z",
   "runs": [
     {
       "id": 21275509534,
@@ -63,6 +63,15 @@
       "km": 12.94,
       "name": "100k/10days: day 9",
       "description": "Vielen Dank an Sabine und Jan \u2764\ufe0f\u2764\ufe0f\u2764\ufe0f FCKAFD & FCKKST"
+    },
+    {
+      "id": 21378517992,
+      "athlete": "a",
+      "date": "2026-12-17",
+      "time": "15:14",
+      "km": 8.2,
+      "name": "100k/10days: day 10",
+      "description": "With rike g . Victory lap! Thank you Jan so much for supporting the last kilometers!"
     }
   ],
   "weather": {
@@ -1040,10 +1049,10 @@
         },
         "10": {
           "code": 2,
-          "temp": 5
+          "temp": 4
         },
         "11": {
-          "code": 3,
+          "code": 2,
           "temp": 6
         },
         "12": {
@@ -1064,7 +1073,7 @@
         },
         "16": {
           "code": 3,
-          "temp": 8
+          "temp": 9
         },
         "17": {
           "code": 3,
@@ -1076,7 +1085,7 @@
         },
         "19": {
           "code": 3,
-          "temp": 7
+          "temp": 8
         },
         "20": {
           "code": 3,
@@ -1092,7 +1101,7 @@
         },
         "23": {
           "code": 3,
-          "temp": 7
+          "temp": 6
         }
       }
     }
